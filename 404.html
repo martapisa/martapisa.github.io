@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Marta Pisa</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/android-chrome-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon/android-chrome-512.png">
+    <link rel="shortcut icon" href="assets/favicon/favicon.ico">
+    <link rel="manifest" href="assets/favicon/site.webmanifest">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Custom Styles for 404 Page -->
+    <style>
+        body.error-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 0 20px;
+            margin: 0;
+            overflow: hidden; 
+            justify-content: space-between;
+        }
+
+        .error-content-wrapper {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .error-layout-tweaks {
+            flex-direction: row !important; 
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 0 !important;
+            width: 100%;
+            gap: 90px;
+            max-width: var(--max-width);
+        }
+
+        .error-code-large {
+            font-size: 7rem; 
+            line-height: 1;
+            font-weight: 300; 
+            color: var(--accent-color);
+            opacity: 0.15;
+            margin-bottom: 0.5rem;
+        }
+        
+        .error-text-block h1 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .status-chevron {
+            font-size: 0.85rem;
+            color: var(--accent-color);
+        }
+
+        .warning-icon {
+            font-size: 1rem;
+            color: var(--accent-color);
+            opacity: 0.8;
+        }
+
+        .error-text-block {
+            text-align: left;
+        }
+
+        /* Return to homepage button */
+        .back-link { 
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 0.5rem;
+            background-color: var(--pill-bg);
+            border: 1px solid var(--pill-border);
+            border-radius: 50px;
+            color: var(--accent-color);
+            padding: 8px 20px;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: all 0.3s ease-in-out;
+            font-weight: 500;
+        }
+
+        /* Hover effect for the Return to homepage button */
+        .back-link:hover {
+            transform: translateY(-2px);
+            filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.8));
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Configurations for smaller screens */
+        @media (max-width: 1024px) {
+            body.error-page {
+                padding: 20px 20px 0px 20px;
+            }
+            .error-layout-tweaks {
+                /* Image above text on smaller screens */
+                flex-direction: column !important;
+                gap: 20px;
+            }
+            .error-text-block {
+                text-align: center;
+                margin-top: 20px;
+            }
+            .error-text-block h1 {
+                justify-content: center;
+            }
+            .error-text-block p {
+                text-align: center;
+                line-height: 1.5;
+            }
+            .error-code-large {
+                font-size: 7rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="error-page">
+    <div class="container error-content-wrapper">
+        <section class="profile-layout error-layout-tweaks">
+            
+            <div class="profile-image">
+                <img src="assets/web/404-profile.png" alt="Profile 404">
+            </div>
+
+            <div class="intro error-text-block">
+                <div class="error-code-large">404</div>
+                <h1>
+                    <i class="fa-solid fa-angle-right status-chevron"></i> 
+                    Status: Destination <span class="no-break">Unreachable&nbsp;<i class="fa-solid fa-triangle-exclamation warning-icon"></i></span>
+                </h1>
+                
+                <p>
+                    Oops! Looks like the page you are looking for doesn't exist or has been moved.
+                </p>
+
+                <a href="index.html" class="back-link">
+                    Return to homepage <i class="fa-solid fa-house"></i>
+                </a>
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <div class="container">
+        <footer class="site-footer">
+            <div class="footer-content">
+                <span>Copyright &copy; 2026 Marta Pisa</span>
+                <span>Built with HTML, CSS and <i class="fa-solid fa-heart"></i></span>
+                <span>Total visitors: <span id="busuanzi_value_site_pv">--</span></span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Visitor Counter Script -->
+    <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
